@@ -1,0 +1,11 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.keras
+*.csv
+lab7/cats/
+lab7/generated_samples/
